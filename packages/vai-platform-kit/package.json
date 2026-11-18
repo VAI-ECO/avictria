@@ -1,0 +1,6 @@
+{
+  "name": "vai-platform-kit-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Two independent platform packages; no production integration configured"
+}

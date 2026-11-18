@@ -1,0 +1,17 @@
+{
+  "copiedAt": "2026-11-18",
+  "files": [
+    {
+      "source": "/Users/bmac/vai-workspaces/vairify-app/src/lib/platformVai.ts",
+      "local": "chainpass/upstream/platformVai.ts",
+      "sha256": "3eb421bf2053f072e99af5e795e57515e410481966c9e9dade839f32b1263199",
+      "use": "runtime parser/formatter"
+    },
+    {
+      "source": "/Users/bmac/vai-workspaces/vairify-app/src/lib/chainpass/proxyClient.ts",
+      "local": "reference-consumer-client/proxyClient.ts",
+      "sha256": "9cb478ed22ace0c78d02597261986670ff5ab110528b7b8715a6b3da90e7e889",
+      "use": "reference only; existing host-specific protected live client not activated"
+    }
+  ]
+}

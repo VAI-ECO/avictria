@@ -1,0 +1,8 @@
+{
+  "name": "@vai-eco/vairify-addons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {".": "./trurevu.mjs", "./react": "./components.jsx"},
+  "peerDependencies": {"react": ">=18"}
+}

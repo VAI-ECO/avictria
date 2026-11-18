@@ -1,0 +1,28 @@
+{
+  "mode": "DEMO",
+  "checks": [
+    "Home renders",
+    "Home has synthetic profile cards",
+    "Dark mode toggles",
+    "Theme persists",
+    "Mobile home no horizontal overflow",
+    "Mobile search no horizontal overflow",
+    "Search initial results populated",
+    "Search paginates",
+    "City filter works",
+    "City page works",
+    "City canonical",
+    "Profile shows no local review writer",
+    "Profile synthetic label",
+    "Category works",
+    "Sitemap category alias works",
+    "FAQ expands answer",
+    "Newsletter database effect",
+    "Trafficking priority database effect",
+    "Sitemap present",
+    "Robots private",
+    "No browser runtime errors"
+  ],
+  "failures": [],
+  "timestamp": "2026-11-18T02:27:04.165Z"
+}

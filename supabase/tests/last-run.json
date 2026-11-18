@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-18T02:11:56.861987+00:00",
+  "scope": "disposable PostgreSQL cluster only; mock Supabase roles/auth.users",
+  "configured_supabase_project_contacted": false,
+  "contract_assertions": 37,
+  "state_assertions": 14,
+  "expected_denials": 23,
+  "schema_sha256": "4ec3ec8b1ba25f2de59c0e02f6a5c42fbef7db22a3f06f24cb9b7c448b908b08",
+  "test_sha256": "033bd4d25027233ed4e59ff068abfd267db81ad71a3d2153f139ff430d083d54",
+  "postgres_version": "initdb (PostgreSQL) 17.10 (Homebrew)",
+  "notices": [
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:56: NOTICE:  PASS no private identity/contact columns",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:57: NOTICE:  PASS all private tables enable RLS",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:58: NOTICE:  PASS public projection excludes visitor-private values",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:68: NOTICE:  PASS rejected Chat writes have no DB effect",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:72: NOTICE:  PASS four-criterion score and 400 Unicode-codepoint comment",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:81: NOTICE:  PASS trafficking reports have mandatory urgent priority",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:85: NOTICE:  PASS anon reads approved active public listing",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:86: NOTICE:  PASS anon cannot see disabled city",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:87: NOTICE:  PASS anon cannot see disabled category",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:88: NOTICE:  PASS anon cannot see pending CMS copy",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:97: NOTICE:  PASS authenticated reads approved listing",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:105: NOTICE:  PASS lapsed credential removes public listing",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:107: NOTICE:  PASS wallet evidence survives rejected mutations",
+    "psql:/Users/bmac/Documents/Codex/2026-11-18/task/Avictria/supabase/tests/foundation.sql:108: NOTICE:  PASS source review survives rejected mutations"
+  ]
+}

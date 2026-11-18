@@ -1,0 +1,17 @@
+
+> avictria@0.1.0 test:browser
+> node tests/browser-public.mjs && node tests/member-browser.mjs && AVICTRIA_SERVER_LOG=data/runtime.log node tests/browser-identity.mjs
+
+{"passed":21,"checks":["Home renders","Home has synthetic profile cards","Dark mode toggles","Theme persists","Mobile home no horizontal overflow","Mobile search no horizontal overflow","Search initial results populated","Search paginates","City filter works","City page works","City canonical","Profile shows no local review writer","Profile synthetic label","Category works","Sitemap category alias works","FAQ expands answer","Newsletter database effect","Trafficking priority database effect","Sitemap present","Robots private","No browser runtime errors"],"failures":[]}
+{
+  "ok": true,
+  "checks": 10,
+  "errors": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:5173/api/chat/threads/b836cd32-b60d-4116-97a8-c13426105279/messages",
+      "status": 422
+    }
+  ]
+}
+{"passed":48,"screenshots":8,"databaseRootHits":0,"mainOriginRootHits":0,"browserErrors":0,"serverLogsChecked":1}

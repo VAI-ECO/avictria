@@ -1,0 +1,31 @@
+
+> avictria@0.1.0 test
+> node --test tests/*.test.mjs packages/vai-platform-kit/kit.test.mjs
+
+✔ one-time demo codes are opaque, expire and do not disclose or persist the root in claims (2.656458ms)
+✔ same root receives separate platform numbers, and GO cannot satisfy PRO (0.28175ms)
+✔ closed assertion refuses root additions, malformed masks and non-platform identifiers (0.140208ms)
+✔ DEMO broker requires server secret, refuses other parent origins and redeems once (22.281959ms)
+✔ current synthetic TruRevu has exactly four criteria and 400 Unicode codepoints (0.486333ms)
+✔ booking add-on only links to the approved HTTPS host (0.066375ms)
+✔ GO consumer persists only its own synthetic platform credential and consumes its challenge (8.884333ms)
+✔ visitor directory, filters, privacy, canonical metadata and DEMO boundaries (80.25725ms)
+✔ signup uses a bound single-use simulated assertion; root never enters DB, canonical VAI does (98.392042ms)
+✔ wallet, immutable test quotes, sponsored city entitlement, early renewal and reminders persist (114.240083ms)
+✔ chat persists pair threads, enforces participants/sender, contact filtering, location consent, private blocks (147.763417ms)
+✔ lapsed identity removes all listing/badge/advertising eligibility and protected review visibility (88.767708ms)
+✔ moderation holds all public contact content; admin actions, CMS/config and reports have DB proof (90.234875ms)
+✔ contact policies catch obfuscation and public captions, without confusing normal sentences (0.178958ms)
+✔ untrusted test-payment success cannot credit a wallet (52.130208ms)
+✔ concurrent pending assertions cannot rebind a newly linked identity or its origination (55.0275ms)
+✔ actual separate-origin DEMO broker handshake uses 64-hex challenge, redeems once and stores no root (60.156083ms)
+✔ a recipient block while a Chat request body is pending prevents the message DB write (90.569334ms)
+✔ credential lapse while a Chat body is pending prevents sending and hides private history (84.031208ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 874.180292

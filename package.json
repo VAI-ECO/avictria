@@ -1,0 +1,23 @@
+{
+  "name": "avictria",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build && vite build --config examples/go-consumer/vite.config.js",
+    "start": "node scripts/dev.mjs --built",
+    "test": "node --test tests/*.test.mjs packages/vai-platform-kit/kit.test.mjs",
+    "test:browser": "node tests/browser-public.mjs && node tests/member-browser.mjs && AVICTRIA_SERVER_LOG=data/runtime.log node tests/browser-identity.mjs",
+    "format": "prettier --write \"src/**/*.{js,jsx}\" \"server/**/*.mjs\" \"shared/**/*.mjs\" \"scripts/**/*.mjs\" \"tests/**/*.mjs\" \"examples/**/*.{mjs,js,jsx}\" \"packages/**/*.{mjs,jsx}\" vite.config.js package.json"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.6.2",
+    "vite": "8.2.2"
+  }
+}

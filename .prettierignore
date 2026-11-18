@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-go/
+references/
+legacy/
+outputs/
+docs/qa/
+packages/vai-platform-kit/chainpass/upstream/
+packages/vai-platform-kit/reference-consumer-client/

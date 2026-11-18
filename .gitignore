@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/
+*.sqlite*
+test-results/
+.DS_Store
+
+dist-go/
+references/
+docs/SOURCE-MANIFEST.json

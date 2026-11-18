@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Current and reserved city coverage rendered after refresh",
+    "Lapse removed DEMO active badge and gated Chat; DB expiry confirmed",
+    "Synthetic client restored active after test"
+  ],
+  "lapsedDatabaseRow": {
+    "id": "58044001-d386-4f92-985f-dd121c29470e",
+    "platform_vai": "YJT60693",
+    "active_until": "2026-11-17T02:22:41.595Z"
+  },
+  "ok": true
+}

@@ -1,0 +1,138 @@
+{
+  "mode": "DEMO",
+  "syntheticOnly": true,
+  "source": "Direct read-only SQLite queries after browser acceptance",
+  "accounts": [
+    {
+      "id": "34933bd8-c9e0-4b9a-a339-67470dc294b1",
+      "email": "member-ui-provider-1794968450255@demo.test",
+      "role": "provider",
+      "platform_vai": "OTX29661",
+      "level": "PRO",
+      "active_until": "2026-11-19T02:20:51.060Z",
+      "originating": 1,
+      "masked_prior": "[]"
+    },
+    {
+      "id": "58044001-d386-4f92-985f-dd121c29470e",
+      "email": "member-ui-client-1794968450255@demo.test",
+      "role": "client",
+      "platform_vai": "YJT60693",
+      "level": "PRO",
+      "active_until": "2026-11-19T02:20:51.484Z",
+      "originating": 1,
+      "masked_prior": "[]"
+    }
+  ],
+  "profile": [
+    {
+      "id": "06e5b7a1-a904-4ab5-bdf0-f52ba6a839f1",
+      "user_id": "34933bd8-c9e0-4b9a-a339-67470dc294b1",
+      "slug": "demo-demo-member-qa-06e5b7",
+      "name": "DEMO Member QA",
+      "title": "A neutral demonstration profile",
+      "status": "approved"
+    }
+  ],
+  "moderation": [
+    {
+      "id": "5b42062a-975e-439a-b966-06107d5b921d",
+      "user_id": "34933bd8-c9e0-4b9a-a339-67470dc294b1",
+      "status": "approved",
+      "flags": "[]",
+      "action_note": "Synthetic member UI acceptance review.",
+      "reviewer_id": "admin-1"
+    }
+  ],
+  "wallet": [
+    {
+      "delta": 100,
+      "kind": "demo_test_topup",
+      "created_at": "2026-11-18T02:20:52.126Z"
+    },
+    {
+      "delta": -20,
+      "kind": "demo_placement",
+      "created_at": "2026-11-18T02:20:52.194Z"
+    },
+    {
+      "delta": -20,
+      "kind": "demo_renewal",
+      "created_at": "2026-11-18T02:20:52.368Z"
+    }
+  ],
+  "placement": [
+    {
+      "id": "f18db95c-5f56-4964-8c84-f3088539ad2a",
+      "user_id": "34933bd8-c9e0-4b9a-a339-67470dc294b1",
+      "expires_at": "2026-12-02T02:20:52.193Z",
+      "created_at": "2026-11-18T02:20:52.193Z"
+    }
+  ],
+  "terms": [
+    {
+      "starts_at": "2026-11-18T02:20:52.193Z",
+      "ends_at": "2026-11-25T02:20:52.193Z",
+      "city_ids": "[\"chicago\",\"london\"]"
+    },
+    {
+      "starts_at": "2026-11-25T02:20:52.193Z",
+      "ends_at": "2026-12-02T02:20:52.193Z",
+      "city_ids": "[\"london\",\"los-angeles\"]"
+    }
+  ],
+  "messages": [
+    {
+      "sender_id": "58044001-d386-4f92-985f-dd121c29470e",
+      "text": "Hello from the synthetic client.",
+      "location": null,
+      "created_at": "2026-11-18T02:20:52.469Z"
+    },
+    {
+      "sender_id": "34933bd8-c9e0-4b9a-a339-67470dc294b1",
+      "text": "Reply from the synthetic provider.",
+      "location": null,
+      "created_at": "2026-11-18T02:20:52.585Z"
+    },
+    {
+      "sender_id": "58044001-d386-4f92-985f-dd121c29470e",
+      "text": null,
+      "location": "{\"latitude\":10,\"longitude\":20}",
+      "created_at": "2026-11-18T02:20:52.801Z"
+    }
+  ],
+  "blocks": [
+    {
+      "owner_id": "58044001-d386-4f92-985f-dd121c29470e",
+      "target_id": "34933bd8-c9e0-4b9a-a339-67470dc294b1"
+    }
+  ],
+  "reports": [
+    {
+      "type": "abuse",
+      "details": "Synthetic report for member interface acceptance.",
+      "status": "resolved",
+      "action_note": "Reviewed local synthetic report.",
+      "reviewer_id": "admin-1"
+    }
+  ],
+  "rootBoundary": {
+    "scannedTables": 24,
+    "syntheticRootHitsInAllTableValues": 0,
+    "files": [
+      {
+        "path": "data/avictria-demo.sqlite",
+        "hits": 0
+      },
+      {
+        "path": "data/avictria-demo.sqlite-wal",
+        "hits": 0
+      },
+      {
+        "path": "data/runtime.log",
+        "hits": 0
+      }
+    ]
+  },
+  "rejectedEmailMessageCount": 0
+}

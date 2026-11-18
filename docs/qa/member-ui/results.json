@@ -1,0 +1,120 @@
+{
+  "run": "1794968824373",
+  "checks": [
+    {
+      "check": "provider registration through iframe",
+      "userId": "4f658752-8c01-446f-bf2d-6b59f11d6a5f",
+      "platformVai": "HFU-46037",
+      "originating": true
+    },
+    {
+      "check": "client registration through iframe",
+      "userId": "8fa710cb-163a-472e-adf1-1fa654632232",
+      "platformVai": "VHW-29292",
+      "originating": true
+    },
+    {
+      "check": "Provider draft persisted in moderation",
+      "moderationId": "6a2c27f8-552b-4888-9a98-80a0c137ae39",
+      "status": "pending"
+    },
+    {
+      "check": "DEMO wallet, multi-city placement and early renewal persisted",
+      "balance": 60,
+      "placement": {
+        "id": "87bddcef-67ee-4d62-8526-f447f9f4703a",
+        "cityIds": [
+          "chicago",
+          "london"
+        ],
+        "nextCityIds": [
+          "london",
+          "los-angeles"
+        ],
+        "cities": [
+          "Chicago",
+          "London"
+        ],
+        "terms": [
+          {
+            "id": "0b0a0ed9-23d1-4025-8369-2e4884bd53a3",
+            "startsAt": "2026-11-18T02:27:05.838Z",
+            "endsAt": "2026-11-25T02:27:05.838Z",
+            "cityIds": [
+              "chicago",
+              "london"
+            ]
+          },
+          {
+            "id": "e7a94ee9-e1d9-4991-8820-f61b50f495ea",
+            "startsAt": "2026-11-25T02:27:05.838Z",
+            "endsAt": "2026-12-02T02:27:05.838Z",
+            "cityIds": [
+              "london",
+              "los-angeles"
+            ]
+          }
+        ],
+        "expiresAt": "2026-12-02T02:27:05.838Z",
+        "active": true,
+        "mode": "DEMO"
+      }
+    },
+    {
+      "check": "Chat persists refresh and contact filter rejected email"
+    },
+    {
+      "check": "Location preview and explicit consent saved",
+      "threadId": "b836cd32-b60d-4116-97a8-c13426105279",
+      "messages": [
+        {
+          "id": "53474301-3347-47cb-a660-bbbb074e7005",
+          "text": "Hello from the synthetic client.",
+          "senderId": "8fa710cb-163a-472e-adf1-1fa654632232",
+          "senderVai": "VHW-29292",
+          "location": null,
+          "createdAt": "2026-11-18T02:27:06.095Z"
+        },
+        {
+          "id": "c175ac5c-c467-42e1-a323-e0a2f99a1c85",
+          "text": "Reply from the synthetic provider.",
+          "senderId": "4f658752-8c01-446f-bf2d-6b59f11d6a5f",
+          "senderVai": "HFU-46037",
+          "location": null,
+          "createdAt": "2026-11-18T02:27:06.221Z"
+        },
+        {
+          "id": "8a8b06bb-f34c-414f-a4b0-99f39645064b",
+          "text": null,
+          "senderId": "8fa710cb-163a-472e-adf1-1fa654632232",
+          "senderVai": "VHW-29292",
+          "location": {
+            "latitude": 10,
+            "longitude": 20
+          },
+          "createdAt": "2026-11-18T02:27:06.438Z"
+        }
+      ]
+    },
+    {
+      "check": "Block and report saved from Chat"
+    },
+    {
+      "check": "Admin report review and unchanged config roundtrip"
+    },
+    {
+      "check": "Lapsed V.A.I. removed badge and gated Chat"
+    },
+    {
+      "check": "Member account phone width has no horizontal overflow"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:5173/api/chat/threads/b836cd32-b60d-4116-97a8-c13426105279/messages",
+      "status": 422
+    }
+  ],
+  "ok": true
+}

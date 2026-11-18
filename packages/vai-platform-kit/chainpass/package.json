@@ -1,0 +1,8 @@
+{
+  "name": "@vai-eco/chainpass-platform",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "exports": {".": "./identity.mjs", "./react": "./components.jsx", "./demo-client": "./demo-client.mjs", "./demo-broker": "./demo-broker.mjs"},
+  "peerDependencies": {"react": ">=18"}
+}

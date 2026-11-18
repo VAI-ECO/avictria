@@ -1,0 +1,116 @@
+{
+  "mode": "DEMO",
+  "timestamp": "2026-11-18T02:27:09.103Z",
+  "checks": [
+    "Actual runtime reports live integrations blocked",
+    "provider: signup persisted with no credential",
+    "provider: no-V.A.I. Chat creation refused",
+    "Provider without V.A.I. refused: /api/profile",
+    "Provider without V.A.I. refused: /api/wallet/topup",
+    "Provider without V.A.I. refused: /api/placements",
+    "provider: challenge is 64 hex and session-bound endpoint",
+    "provider: iframe is a separate origin",
+    "provider: browser same-origin policy protects root field",
+    "provider: wrong-origin postMessage ignored",
+    "Root input is empty before screenshot provider-separate-origin-box-empty",
+    "provider: PRO synthetic credential active",
+    "provider: originating flag preserved",
+    "provider: masked prior numbers only",
+    "provider: identity and attribution persist after refresh",
+    "provider: platform receives only opaque code",
+    "provider: actual broker code replay refused",
+    "client: signup persisted with no credential",
+    "client: no-V.A.I. Chat creation refused",
+    "client: challenge is 64 hex and session-bound endpoint",
+    "client: iframe is a separate origin",
+    "client: browser same-origin policy protects root field",
+    "client: wrong-origin postMessage ignored",
+    "Root input is empty before screenshot client-separate-origin-box-empty",
+    "client: PRO synthetic credential active",
+    "client: originating flag preserved",
+    "client: masked prior numbers only",
+    "client: identity and attribution persist after refresh",
+    "client: platform receives only opaque code",
+    "client: actual broker code replay refused",
+    "Provider and client have distinct synthetic platform numbers",
+    "GO consumer stores its own canonical 8-character identifier",
+    "Same root is separated across Avictria and GO platforms",
+    "GO consumer has no Chat, TruRevu or booking modules",
+    "GO consumer has no Chat or review forms",
+    "GO badge expressly says DEMO",
+    "GO identity persists after browser refresh",
+    "GO mobile has no horizontal overflow",
+    "All three root submissions reach only the separate DEMO issuer",
+    "No Avictria or GO request URL/body contains either root",
+    "No captured browser console log contains either root",
+    "Both role records persist canonical platform numbers in actual database",
+    "Both originating flags persist in actual database",
+    "Both backend challenges were consumed",
+    "data/avictria-demo.sqlite: zero root matches in rows and database/WAL bytes",
+    "data/go-demo.sqlite: zero root matches in rows and database/WAL bytes",
+    "Actual server log has zero root matches: data/runtime.log",
+    "No browser runtime errors"
+  ],
+  "screenshots": [
+    "provider-before-vai.png",
+    "provider-separate-origin-box-empty.png",
+    "provider-pro-credential-persisted.png",
+    "client-before-vai.png",
+    "client-separate-origin-box-empty.png",
+    "client-pro-credential-persisted.png",
+    "go-consumer-active-desktop.png",
+    "go-consumer-active-mobile.png"
+  ],
+  "accounts": [
+    {
+      "id": "3c425407-0df2-4a4a-a735-09e73a902339",
+      "role": "provider",
+      "platform_vai": "ALI44612",
+      "level": "PRO",
+      "originating": 1,
+      "masked_prior": "[]"
+    },
+    {
+      "id": "b3db9953-1408-4005-8c2c-fb364d80fcc2",
+      "role": "client",
+      "platform_vai": "PGG92039",
+      "level": "PRO",
+      "originating": 0,
+      "masked_prior": "[\"XXX-XX987\"]"
+    }
+  ],
+  "databases": [
+    {
+      "path": "data/avictria-demo.sqlite",
+      "tables": 24,
+      "sqlRootHits": 0,
+      "binaryRootHits": 0
+    },
+    {
+      "path": "data/go-demo.sqlite",
+      "tables": 1,
+      "sqlRootHits": 0,
+      "binaryRootHits": 0
+    }
+  ],
+  "transport": {
+    "observedMainOriginRequests": 54,
+    "separateIssuerRootSubmissions": 3,
+    "mainOriginRootHits": 0,
+    "browserConsoleRootHits": 0
+  },
+  "serverLogs": [
+    {
+      "path": "data/runtime.log",
+      "bytes": 281,
+      "rootHits": 0
+    }
+  ],
+  "serverLogScan": "Complete for supplied runtime logs",
+  "browserErrors": [],
+  "liveCapabilities": {
+    "chainpass": "BLOCKED",
+    "payments": "BLOCKED",
+    "trurevu": "BLOCKED"
+  }
+}
